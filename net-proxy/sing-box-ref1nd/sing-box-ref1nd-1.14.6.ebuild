@@ -27,7 +27,7 @@ RDEPEND="
 	acct-group/sing-box
 	acct-user/sing-box
 "
-BDEPEND=">=dev-lang/go-1.25.5"
+BDEPEND=">=dev-lang/go-1.26.0"
 
 src_unpack() {
 	git-r3_src_unpack
