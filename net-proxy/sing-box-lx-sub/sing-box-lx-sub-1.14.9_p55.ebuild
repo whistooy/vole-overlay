@@ -46,7 +46,7 @@ src_unpack() {
 }
 
 src_compile() {
-	local mytags="badlinkname,tfogo_checklinkname0,"
+	local mytags="http2legacy,badlinkname,tfogo_checklinkname0,"
 	use acme && mytags+="with_acme,"
 	use awg && mytags+="with_awg,"
 	use ccm && mytags+="with_ccm,"
