@@ -28,9 +28,9 @@ KEYWORDS="~amd64 ~arm64 ~riscv"
 # Differences from upstream: naive disabled by default; no embedded tor/ebpf;
 # extra lx tags: awg, lx-chain, lxd, trusttunnel, xhttp.
 IUSE="
-	+acme +awg +ccm +clash-api +cloudflared +dhcp grpc +gvisor +lx-chain
-	+lxd naive +ocm +openconnect +openvpn +quic +tailscale +trusttunnel
-	+usbip +utls v2ray-api +wireguard +xhttp
+	+acme +awg +clash-api +cloudflared +dhcp grpc +gvisor +lx-chain +lxd
+	naive +openconnect +openvpn +quic +tailscale +trusttunnel +usbip +utls
+	v2ray-api +wireguard +xhttp
 "
 REQUIRED_USE="awg? ( wireguard )"
 
@@ -49,7 +49,6 @@ src_compile() {
 	local mytags="http2legacy,badlinkname,tfogo_checklinkname0,"
 	use acme && mytags+="with_acme,"
 	use awg && mytags+="with_awg,"
-	use ccm && mytags+="with_ccm,"
 	use clash-api && mytags+="with_clash_api,"
 	use cloudflared && mytags+="with_cloudflared,"
 	use dhcp && mytags+="with_dhcp,"
@@ -58,7 +57,6 @@ src_compile() {
 	use lx-chain && mytags+="with_lx_chain,"
 	use lxd && mytags+="with_lxd,with_lx_command,"
 	use naive && mytags+="with_purego,with_naive_outbound,"
-	use ocm && mytags+="with_ocm,"
 	use openconnect && mytags+="with_openconnect,"
 	use openvpn && mytags+="with_openvpn,"
 	use quic && mytags+="with_quic,"

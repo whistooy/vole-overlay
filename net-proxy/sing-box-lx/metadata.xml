@@ -10,7 +10,6 @@
 	<use>
 		<flag name="acme">Enable ACME TLS certificate support</flag>
 		<flag name="awg">Enable AmneziaWG 2.0 obfuscated WireGuard support</flag>
-		<flag name="ccm">Enable ciphertext configuration mode support</flag>
 		<flag name="clash-api">Enable Clash API support</flag>
 		<flag name="cloudflared">Enable Cloudflare UDP-over-TCP tunnel support</flag>
 		<flag name="dhcp">Enable DHCP based configuration</flag>
@@ -19,7 +18,6 @@
 		<flag name="lx-chain">Enable nested tunnel chaining support</flag>
 		<flag name="lxd">Enable sing-box lxd management daemon and RPC command extensions</flag>
 		<flag name="naive">Enable NaiveProxy (Cronet/Chrome network stack) outbound support</flag>
-		<flag name="ocm">Enable OpenConnect mode support</flag>
 		<flag name="openconnect">Enable OpenConnect outbound support</flag>
 		<flag name="openvpn">Enable OpenVPN outbound support</flag>
 		<flag name="quic">Enable QUIC based transports</flag>
