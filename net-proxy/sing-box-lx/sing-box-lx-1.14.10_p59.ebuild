@@ -12,6 +12,7 @@ EGIT_COMMIT="v${MY_PV}"
 
 EGIT_SUBMODULES=(
 	submodules/gvisor
+	submodules/sing-quic
 	submodules/sing-tun
 	submodules/utls
 	submodules/wireguard-go
