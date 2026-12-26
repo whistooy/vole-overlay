@@ -19,7 +19,7 @@ KEYWORDS="~amd64 ~arm64 ~riscv"
 # Defaults: https://github.com/reF1nd/sing-box/blob/reF1nd-stable/release/DEFAULT_BUILD_TAGS
 # Differences from upstream: no embedded tor, extra with_ebpf.
 IUSE="
-	+acme +ccm +clash-api +cloudflared +dhcp ebpf grpc +gvisor naive +ocm
+	+acme +clash-api +cloudflared +dhcp ebpf grpc +gvisor naive
 	+openconnect +openvpn +quic +tailscale +usbip +utls v2ray-api +wireguard
 "
 
@@ -35,9 +35,8 @@ src_unpack() {
 }
 
 src_compile() {
-	local mytags
+	local mytags="http2legacy,badlinkname,tfogo_checklinkname0,"
 	use acme && mytags+="with_acme,"
-	use ccm && mytags+="with_ccm,"
 	use clash-api && mytags+="with_clash_api,"
 	use cloudflared && mytags+="with_cloudflared,"
 	use dhcp && mytags+="with_dhcp,"
@@ -45,7 +44,6 @@ src_compile() {
 	use grpc && mytags+="with_grpc,"
 	use gvisor && mytags+="with_gvisor,"
 	use naive && mytags+="with_purego,with_naive_outbound,"
-	use ocm && mytags+="with_ocm,"
 	use openconnect && mytags+="with_openconnect,"
 	use openvpn && mytags+="with_openvpn,"
 	use quic && mytags+="with_quic,"
